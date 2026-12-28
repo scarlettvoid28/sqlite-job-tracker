@@ -1,3 +1,4 @@
+# SQLite Job Tracker - Python CRUD Project
 import sqlite3
 
 def main():
